@@ -1,0 +1,28 @@
+{
+  "name": "@flyskypie/biomes-cayley-wasm",
+  "version": "0.1.0",
+  "description": "",
+  "type": "module",
+  "main": "./dist/wasm_nodejs/cayley.js",
+  "module": "./dist/wasm_bundler/cayley.js",
+  "types": "./dist/wasm_bundler/cayley.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/wasm_nodejs/cayley.js",
+      "require": "./dist/wasm_bundler/cayley.js"
+    },
+    "./wasm_bundler/*": "./wasm_bundler/*",
+    "./wasm_nodejs/*": "./wasm_nodejs/*"
+  },
+  "scripts": {},
+  "files": [
+    "dist",
+    "LICENSE",
+    "package.json",
+    "README.md"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "packageManager": "pnpm@10.22.0"
+}
