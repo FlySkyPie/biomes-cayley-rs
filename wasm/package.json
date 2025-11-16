@@ -1,18 +1,22 @@
 {
   "name": "@flyskypie/biomes-cayley-wasm",
   "version": "0.1.0",
-  "description": "",
+  "description": "WASM build of Biome's Cayley module.",
   "type": "module",
-  "main": "./dist/wasm_nodejs/cayley.js",
-  "module": "./dist/wasm_bundler/cayley.js",
-  "types": "./dist/wasm_bundler/cayley.d.ts",
+  "main": "./dist/commonjs/cayley.js",
+  "module": "./dist/web/cayley.js",
+  "types": "./dist/web/cayley.d.ts",
   "exports": {
     ".": {
-      "import": "./dist/wasm_nodejs/cayley.js",
-      "require": "./dist/wasm_bundler/cayley.js"
+      "import": "./dist/web/cayley.js",
+      "require": "./dist/commonjs/cayley.js"
     },
-    "./wasm_bundler/*": "./wasm_bundler/*",
-    "./wasm_nodejs/*": "./wasm_nodejs/*"
+    "./web": "./dist/web/cayley.js",
+    "./commonjs": "./dist/commonjs/cayley.js",
+    "./bundle": "./dist/bundle/cayley.js",
+    "./web/*": "./dist/web/*",
+    "./commonjs/*": "./dist/commonjs/*",
+    "./bundle/*": "./dist/bundle/*"
   },
   "scripts": {},
   "files": [
@@ -22,7 +26,6 @@
     "README.md"
   ],
   "keywords": [],
-  "author": "",
   "license": "MIT",
   "packageManager": "pnpm@10.22.0"
 }
